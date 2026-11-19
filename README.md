@@ -68,19 +68,19 @@ FFmpeg и LibreOffice входят в установщик. Отдельно и�
 
 | Файл | Для чего |
 | --- | --- |
-| `youpzdev.Formivy-win-x64-Setup.exe` | Установщик приложения |
+| `youpzdev.Formivy-win-x64.msi` | Установщик приложения |
 | `SHA256SUMS` | Контрольные суммы файлов этой версии |
 | `youpzdev.Formivy-<версия>-win-x64-full.nupkg` | Пакет для встроенного обновления |
 | `releases.win-x64.json` | Индекс доступной версии для обновлялки |
 
-Для обычной установки нужен `.exe`. Пакет `.nupkg` и JSON руками трогать не нужно
+Для обычной установки нужен `.msi`: открой его и пройди стандартный мастер Windows. Пакет `.nupkg` и JSON руками трогать не нужно
 
 ## Проверить скачанный файл
 
 Возьми установщик и `SHA256SUMS` из одного и того же релиза. В папке со скачанным файлом открой PowerShell:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\youpzdev.Formivy-win-x64-Setup.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\youpzdev.Formivy-win-x64.msi
 ```
 
 Полный хеш должен совпасть со строкой установщика в `SHA256SUMS`. Не совпал - файл не запускай

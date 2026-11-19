@@ -68,19 +68,19 @@ Each release will include:
 
 | File | What it's for |
 | --- | --- |
-| `youpzdev.Formivy-win-x64-Setup.exe` | App installer |
+| `youpzdev.Formivy-win-x64.msi` | App installer |
 | `SHA256SUMS` | Checksums for that release's files |
 | `youpzdev.Formivy-<version>-win-x64-full.nupkg` | Package used by the built-in updater |
 | `releases.win-x64.json` | Version index used by the updater |
 
-For a normal installation, you need the `.exe`. You don't need to do anything with the `.nupkg` or JSON files yourself
+For a normal installation, open the `.msi` and follow the standard Windows installer wizard. You don't need to do anything with the `.nupkg` or JSON files yourself
 
 ## Verify your download
 
 Get the installer and `SHA256SUMS` from the same release. Open PowerShell in the folder containing the download:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\youpzdev.Formivy-win-x64-Setup.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\youpzdev.Formivy-win-x64.msi
 ```
 
 The full hash must match the installer's entry in `SHA256SUMS`. If it doesn't match, don't run the file
