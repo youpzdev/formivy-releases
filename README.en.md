@@ -16,7 +16,7 @@ by [youpzdev](https://github.com/youpzdev)
 
 Formivy runs in the system tray. You don't need to open a separate converter window
 
-1. Select a file or a whole batch in your file manager
+1. Select a file or a whole batch in File Explorer or on the Windows desktop
 2. Hold the shortcut. A small progress ring fills around the cursor
 3. The ring opens into a radial menu with suitable output formats
 4. Pick one. Go straight to quick conversion, or open the settings if you want to tweak the result
@@ -56,7 +56,7 @@ A downloaded package stays available between launches. If you close the app and 
 
 Local package tests cover finding a newer version, downloading it, checking its checksum, restoring a downloaded update, and refusing a downgrade. Corrupted packages fail verification. Installation with a restart and the full update cycle through published GitHub releases haven't been tested yet
 
-The tray, global shortcut, Explorer selection, and multi-monitor placement are implemented, but have only been checked through source review and isolated tests so far. Live input still needs testing. Desktop selection and third-party file managers aren't supported in this version
+The tray, global shortcut, Explorer selection, and multi-monitor placement are implemented, but have only been checked through source review and isolated tests so far. Live input still needs testing. Desktop selection is also implemented; third-party file managers aren't supported yet
 
 ## Download
 
