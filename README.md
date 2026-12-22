@@ -1,92 +1,96 @@
-# Formivy
+<p align="center">
+  <img src="assets/banner-en.svg" alt="Formivy. A converter right at your cursor" width="100%">
+</p>
 
-[English](README.en.md) | Русский
+<p align="center">
+  <a href="https://github.com/youpzdev/formivy-releases/releases/latest/download/Formivy-Setup.exe"><img src="assets/download-en.svg" alt="Download Formivy for Windows" height="60"></a>
+</p>
 
-Конвертер для Windows с радиальным меню прямо под курсором
+<p align="center">
+  English&nbsp;&nbsp;|&nbsp;&nbsp;<a href="README.ru.md">Русский</a>
+</p>
 
-Есть видос в `.mov`, а тебе нужен `.mp4`. Или гифка на несколько секунд, чтобы кинуть в чат. Ради этого приходится открывать отдельную прогу, искать файл ещё раз, разбираться с экспортом. С пачкой файлов та же возня, только дольше
+You have a `.mov` and the chat wants an `.mp4`. The usual way is to open a separate program, find the file all over again and dig through export settings.
 
-Вся идея Formivy в том, чтобы сократить этот путь: **выделил файл, зажал бинд, выбрал формат**. Всё начинается там, где файл уже лежит
+Formivy skips that part. Select files in Explorer or on the desktop, hold **Ctrl + Alt + Space** for a moment, and a ring of formats opens around the cursor. One click and the new file lands next to the original.
 
-by [youpzdev](https://github.com/youpzdev)
+<p align="center">
+  <img src="assets/ring-en.png" alt="A ring of formats around the cursor over a folder with photos" width="49%">
+  <img src="assets/tune-en.png" alt="Settings for a video: trim, frame rate, width and quality" width="49%">
+</p>
 
-> **Пока в разработке.** Первая тестовая версия собрана локально, публичного релиза ещё нет. Конвертация проверена на настоящих файлах, а живой сценарий с треем, биндом и выделением в Проводнике ещё требует проверки в Windows
+## <img src="assets/icon-stack.svg" width="28" align="absmiddle" alt=""> What it can do
 
-## Как это работает
+<table>
+  <tr>
+    <td width="64"><img src="assets/icon-cursor.svg" width="44" alt=""></td>
+    <td><b>No main window.</b> Formivy sits in the tray. Formats, progress and the result all show up at the cursor.</td>
+  </tr>
+  <tr>
+    <td><img src="assets/icon-cut.svg" width="44" alt=""></td>
+    <td><b>Settings when you want them.</b> Right-click a format to trim a video, change its speed, rotate it, set the width and frame rate, or squeeze it under a size limit such as 10 MB.</td>
+  </tr>
+  <tr>
+    <td><img src="assets/icon-stack.svg" width="44" alt=""></td>
+    <td><b>Up to 100 files at once.</b> Only formats that suit every selected file are offered. A pile of scans can become one PDF.</td>
+  </tr>
+  <tr>
+    <td><img src="assets/icon-lock.svg" width="44" alt=""></td>
+    <td><b>Files stay on your PC.</b> Everything is converted locally, so no account and no upload. The internet is only used for updates, and the automatic check can be turned off.</td>
+  </tr>
+  <tr>
+    <td><img src="assets/icon-page.svg" width="44" alt=""></td>
+    <td><b>Originals are never touched.</b> If the name is taken, the new file gets a number.</td>
+  </tr>
+  <tr>
+    <td><img src="assets/icon-globe.svg" width="44" alt=""></td>
+    <td><b>English and Russian.</b> The language follows Windows and can be switched in the settings.</td>
+  </tr>
+</table>
 
-После запуска Formivy живёт в трее, отдельное окно конвертера открывать не нужно
+## <img src="assets/icon-picture.svg" width="28" align="absmiddle" alt=""> Formats
 
-1. Выделяешь файл или сразу пачку в Проводнике или на рабочем столе
-2. Зажимаешь бинд. Вокруг курсора заполняется небольшое кольцо удержания
-3. Кольцо раскрывается в радиальное меню с подходящими форматами
-4. Выбираешь нужный. Дальше либо быстрая конвертация, либо параметры, если хочется подкрутить результат
+| | From | To |
+|:-:|---|---|
+| <img src="assets/icon-video.svg" width="32" alt="Video"> | MOV, MP4, MKV, AVI, WEBM, M4V, MPEG, MPG | MP4, WEBP, GIF, WEBM, MOV, MKV, AVI, MP3, WAV, M4A, OGG |
+| <img src="assets/icon-video.svg" width="32" alt="GIF"> | GIF | MP4, WEBP, WEBM, GIF, MOV, MKV |
+| <img src="assets/icon-sound.svg" width="32" alt="Sound"> | MP3, WAV, FLAC, OGG, M4A, AAC, OPUS, WMA, AIFF | MP3, WAV, FLAC, M4A, OGG, OPUS |
+| <img src="assets/icon-picture.svg" width="32" alt="Pictures"> | PNG, JPG, WEBP, BMP, TIFF, AVIF | PNG, JPG, WEBP, PDF, AVIF, ICO, TIFF, BMP |
+| <img src="assets/icon-page.svg" width="32" alt="PDF"> | PDF | PNG, JPG, WEBP, TXT |
+| <img src="assets/icon-page.svg" width="32" alt="Documents"> | DOC, DOCX, ODT, RTF, TXT | PDF, DOCX, ODT, RTF, TXT |
+| <img src="assets/icon-table.svg" width="32" alt="Spreadsheets"> | XLS, XLSX, ODS, CSV | PDF, XLSX, ODS, CSV |
+| <img src="assets/icon-slides.svg" width="32" alt="Slides"> | PPT, PPTX, ODP | PDF, PPTX, ODP |
 
-Обычный сценарий должен занимать несколько движений. Если нужно просто получить MP4 из MOV, незачем каждый раз копаться в кодеках. А если делаешь GIF, уже есть смысл выбрать фрагмент, частоту кадров и сжатие
+A few limits worth knowing: a PDF turns into pictures or plain text but not into an editable document, CSV gets only the first sheet, and transparency becomes white in JPG, BMP and AVIF.
 
-## Быстро или с настройками
+## <img src="assets/icon-download.svg" width="28" align="absmiddle" alt=""> Install
 
-Быстрый режим задуман для случаев, когда нужен другой формат и больше ничего. Выбрал его в колесе, подтвердил конвертацию, забрал результат
+<p align="center">
+  <img src="assets/setup-en.png" alt="Formivy installer" width="360">
+</p>
 
-По "Настроить" рядом с курсором открывается компактная панель. На примере GIF:
+1. Download [Formivy-Setup.exe](https://github.com/youpzdev/formivy-releases/releases/latest/download/Formivy-Setup.exe). It is 616 MB because the video and document engines are inside.
+2. Run it and press **Install**. No admin rights, no internet. You need Windows 10 or 11 x64 and about 3.1 GB of free space for the installation itself; the program takes 2 GB afterwards.
+3. Select something in Explorer and hold **Ctrl + Alt + Space**.
 
-- **Фрагмент.** Откуда начать и где закончить, чтобы не превращать целый видос в одну здоровенную гифку
-- **Частота кадров.** Насколько плавной получится анимация
-- **Размер картинки.** Когда исходные 1920 пикселей для сообщения в чате объективно лишние
-- **Сжатие.** Что сейчас важнее: картинка почище или файл поменьше
-
-Конкретный набор параметров зависит от формата. Настройка должна менять результат, иначе какой от неё смысл
-
-## Какие файлы
-
-В первой версии есть видео, музыка, изображения и офисные документы. Для видео доступны MP4, WEBM, GIF и извлечение звука в MP3/WAV; для аудио MP3, WAV, FLAC и OGG; для изображений PNG, JPG и WEBP. Документы, таблицы и презентации конвертируются внутри своего семейства и экспортируются в PDF
-
-Но "вообще всё во всё" обещать было бы странно. У форматов разные возможности, особенно у документов, где важны шрифты, таблицы и вёрстка. PDF сейчас доступен как результат, обратной конвертации в редактируемый документ нет
-
-Для пачек тоже нужен понятный результат: какие файлы получилось обработать, какие нет и почему. Тихо пропустить половину выделения и написать "готово" было бы весьма сомнительной помощью)
-
-## Что готово сейчас
-
-Есть колесо у курсора, быстрый запуск, компактные параметры и очередь до 100 файлов. Прогресс, отмена и результат показываются рядом. Оригиналы сохраняются, готовым файлам выбирается свободное имя. Крестик панели скрывает её, настоящий выход находится в меню трея
-
-FFmpeg и LibreOffice входят в установщик. Отдельно искать и ставить конвертеры не потребуется. Первый запуск обработки документа может занять несколько секунд, особенно на холодном LibreOffice
-
-Проверка новых версий при запуске отключается в настройках. Скачивание запускается по кнопке, установка требует отдельного подтверждения и перезапуска
-
-Скачанный пакет сохраняется между запусками. Если закрыл приложение, а потом остался без сети, уже загруженное обновление не нужно качать заново
-
-На локальных пакетах проверены поиск новой версии, загрузка, контрольная сумма, восстановление скачанного обновления и отказ от понижения версии. Повреждённый пакет проверку не проходит. Саму установку с перезапуском и полный цикл через опубликованные GitHub-релизы пока не проверял
-
-Трей, глобальный бинд, выделение Проводника и размещение на разных мониторах реализованы, но пока проверены чтением кода и отдельными тестами, без живого ввода. Выделение на рабочем столе тоже реализовано; сторонние файловые менеджеры пока не поддерживаются
-
-## Скачать
-
-Публичных релизов пока нет. Когда появится первая версия, установщик будет на странице [Releases](https://github.com/youpzdev/formivy-releases/releases)
-
-Целевая платформа: Windows 10 и 11, 64 бита. Установщик собирается вместе с .NET, отдельно ставить среду выполнения не потребуется
-
-В релизе будут:
-
-| Файл | Для чего |
-| --- | --- |
-| `youpzdev.Formivy-win-x64.msi` | Установщик приложения |
-| `SHA256SUMS` | Контрольные суммы файлов этой версии |
-| `youpzdev.Formivy-<версия>-win-x64-full.nupkg` | Пакет для встроенного обновления |
-| `releases.win-x64.json` | Индекс доступной версии для обновлялки |
-
-Для обычной установки нужен `.msi`: открой его и пройди стандартный мастер Windows. Пакет `.nupkg` и JSON руками трогать не нужно
-
-## Проверить скачанный файл
-
-Возьми установщик и `SHA256SUMS` из одного и того же релиза. В папке со скачанным файлом открой PowerShell:
+**Windows will warn you about an unknown publisher.** The installer has no paid code-signing certificate yet, so SmartScreen shows a blue window. Press **More info**, then **Run anyway**. To be sure you have the original file, compare its hash with `SHA256SUMS` from the [release page](https://github.com/youpzdev/formivy-releases/releases/latest):
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\youpzdev.Formivy-win-x64.msi
+Get-FileHash .\Formivy-Setup.exe -Algorithm SHA256
 ```
 
-Полный хеш должен совпасть со строкой установщика в `SHA256SUMS`. Не совпал - файл не запускай
+To remove Formivy, use Settings, Apps, Installed apps in Windows.
 
-Контрольная сумма помогает заметить повреждённую или изменённую загрузку. Подпись разработчика она не заменяет. Локальные тестовые сборки пока без подписи издателя
+## <img src="assets/icon-help.svg" width="28" align="absmiddle" alt=""> If something goes wrong
 
-## Что лежит в этом репозитории
+**Nothing happens when I hold the keys.** Another program may already use this combination. Open Formivy settings from the tray and choose F8 or F9 instead of Space.
 
-Здесь будут готовые сборки, описания версий и контрольные суммы. Исходники Formivy закрыты и в этот репозиторий не входят
+**The format I need is missing.** With several files selected you only see what they have in common. Look behind the **More** drop too.
+
+**Something else.** [Open an issue](https://github.com/youpzdev/formivy-releases/issues) and mention your Windows version, the source format and the target format.
+
+## <img src="assets/icon-lock.svg" width="28" align="absmiddle" alt=""> License
+
+Formivy is closed-source software. This repository holds only finished releases and this page. Copyright 2026 [youpzdev](https://github.com/youpzdev), all rights reserved.
+
+The program runs FFmpeg (GPL v3) and LibreOffice (MPL 2.0) as separate processes. They keep their own licenses, and the license texts are installed with the program. FFmpeg sources are attached to every release as `ffmpeg-9.0.2-sources.zip`; LibreOffice sources are on the [Document Foundation site](https://download.documentfoundation.org/libreoffice/src/26.8.3/).

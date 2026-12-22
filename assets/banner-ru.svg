@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" width="1280" height="480" role="img" aria-label="Formivy. Конвертер прямо у курсора Выдели файлы, удержи клавиши, выбери формат.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.5" y2="1"><stop stop-color="#33413b"/><stop offset="1" stop-color="#141a18"/></linearGradient>
+    <linearGradient id="logo" gradientUnits="userSpaceOnUse" x1="106" y1="150" x2="171" y2="85"><stop offset="0.38" stop-color="#fff"/><stop offset="0.78" stop-color="#ff7d4a"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity="0.75"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.14"/><stop offset="1" stop-color="#fff" stop-opacity="0.45"/></linearGradient>
+    <radialGradient id="glass"><stop offset="0.6" stop-color="#26302c" stop-opacity="0.9"/><stop offset="1" stop-color="#33413b" stop-opacity="0.72"/></radialGradient>
+    <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset="0.3" stop-color="#fff"/></linearGradient>
+    <mask id="m"><rect x="680" width="600" height="480" fill="url(#fade)"/></mask>
+    <clipPath id="c"><rect width="1280" height="480" rx="36"/></clipPath>
+    <style>
+      .d { animation: pop 0.7s cubic-bezier(0.2, 1.5, 0.4, 1) backwards }
+      @keyframes pop { from { transform: scale(0); opacity: 0 } }
+      @media (prefers-reduced-motion: reduce) { .d { animation: none } }
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+  <rect width="1280" height="480" fill="url(#bg)"/>
+  <g mask="url(#m)"><g fill="#fff" fill-opacity="0.14"><rect x="700" y="36" width="18" height="18" rx="5"/><text x="727" y="50" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">clip.mov</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="852" y="36" width="18" height="18" rx="5"/><text x="879" y="50" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">table.xlsx</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1004" y="36" width="18" height="18" rx="5"/><text x="1031" y="50" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">notes.txt</text></g>
+<g fill="#ff7d4a" fill-opacity="0.5"><rect x="1156" y="36" width="18" height="18" rx="5"/><text x="1183" y="50" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">report.odt</text></g>
+<g fill="#ff7d4a" fill-opacity="0.5"><rect x="700" y="86" width="18" height="18" rx="5"/><text x="727" y="100" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">report.odt</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="852" y="86" width="18" height="18" rx="5"/><text x="879" y="100" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">page.pdf</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1004" y="86" width="18" height="18" rx="5"/><text x="1031" y="100" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">photo.png</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1156" y="86" width="18" height="18" rx="5"/><text x="1183" y="100" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">talk.pptx</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="700" y="136" width="18" height="18" rx="5"/><text x="727" y="150" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">talk.pptx</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="852" y="136" width="18" height="18" rx="5"/><text x="879" y="150" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">cover.webp</text></g>
+<g fill="#ff7d4a" fill-opacity="0.5"><rect x="1004" y="136" width="18" height="18" rx="5"/><text x="1031" y="150" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">scan.jpg</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1156" y="136" width="18" height="18" rx="5"/><text x="1183" y="150" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">loop.gif</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="700" y="186" width="18" height="18" rx="5"/><text x="727" y="200" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">loop.gif</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="852" y="186" width="18" height="18" rx="5"/><text x="879" y="200" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">song.flac</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1004" y="186" width="18" height="18" rx="5"/><text x="1031" y="200" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">voice.wav</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1156" y="186" width="18" height="18" rx="5"/><text x="1183" y="200" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">clip.mov</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="700" y="236" width="18" height="18" rx="5"/><text x="727" y="250" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">clip.mov</text></g>
+<g fill="#ff7d4a" fill-opacity="0.5"><rect x="852" y="236" width="18" height="18" rx="5"/><text x="879" y="250" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">table.xlsx</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1004" y="236" width="18" height="18" rx="5"/><text x="1031" y="250" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">notes.txt</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1156" y="236" width="18" height="18" rx="5"/><text x="1183" y="250" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">report.odt</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="700" y="286" width="18" height="18" rx="5"/><text x="727" y="300" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">report.odt</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="852" y="286" width="18" height="18" rx="5"/><text x="879" y="300" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">page.pdf</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1004" y="286" width="18" height="18" rx="5"/><text x="1031" y="300" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">photo.png</text></g>
+<g fill="#ff7d4a" fill-opacity="0.5"><rect x="1156" y="286" width="18" height="18" rx="5"/><text x="1183" y="300" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">talk.pptx</text></g>
+<g fill="#ff7d4a" fill-opacity="0.5"><rect x="700" y="336" width="18" height="18" rx="5"/><text x="727" y="350" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">talk.pptx</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="852" y="336" width="18" height="18" rx="5"/><text x="879" y="350" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">cover.webp</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1004" y="336" width="18" height="18" rx="5"/><text x="1031" y="350" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">scan.jpg</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1156" y="336" width="18" height="18" rx="5"/><text x="1183" y="350" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">loop.gif</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="700" y="386" width="18" height="18" rx="5"/><text x="727" y="400" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">loop.gif</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="852" y="386" width="18" height="18" rx="5"/><text x="879" y="400" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">song.flac</text></g>
+<g fill="#ff7d4a" fill-opacity="0.5"><rect x="1004" y="386" width="18" height="18" rx="5"/><text x="1031" y="400" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">voice.wav</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1156" y="386" width="18" height="18" rx="5"/><text x="1183" y="400" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">clip.mov</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="700" y="436" width="18" height="18" rx="5"/><text x="727" y="450" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">clip.mov</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="852" y="436" width="18" height="18" rx="5"/><text x="879" y="450" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">table.xlsx</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1004" y="436" width="18" height="18" rx="5"/><text x="1031" y="450" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">notes.txt</text></g>
+<g fill="#fff" fill-opacity="0.14"><rect x="1156" y="436" width="18" height="18" rx="5"/><text x="1183" y="450" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="15">report.odt</text></g>
+</g>
+  <text x="80" y="172" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="84" font-weight="700" letter-spacing="-2" fill="#fff">Formivy</text>
+  <text x="84" y="246" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="33" font-weight="600" fill="#fff">Конвертер прямо у курсора</text>
+  <text x="84" y="290" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="23" fill="#fff" fill-opacity="0.72">Выдели файлы, удержи клавиши, выбери формат.</text>
+  <rect x="84" y="366" width="78" height="42" rx="21" fill="#fff" fill-opacity="0.1" stroke="#fff" stroke-opacity="0.22"/><text x="123.0" y="393" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="18" font-weight="600" fill="#fff">Ctrl</text><text x="179" y="394" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="20" fill="#fff" fill-opacity="0.5">+</text><rect x="196" y="366" width="67" height="42" rx="21" fill="#fff" fill-opacity="0.1" stroke="#fff" stroke-opacity="0.22"/><text x="229.5" y="393" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="18" font-weight="600" fill="#fff">Alt</text><text x="280" y="394" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="20" fill="#fff" fill-opacity="0.5">+</text><rect x="297" y="366" width="89" height="42" rx="21" fill="#fff" fill-opacity="0.1" stroke="#fff" stroke-opacity="0.22"/><text x="341.5" y="393" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="18" font-weight="600" fill="#fff">Space</text>
+  <g class="d" style="transform-origin:985px 240px">
+    <circle cx="985" cy="240" r="76" fill="url(#glass)"/><circle cx="985" cy="240" r="75.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+    <path transform="translate(912.5 169.2) scale(0.56)" d="M157.7 144.5A52 52 0 1 1 111.5 98.3A24 24 0 0 0 137.6 78.8A34 34 0 1 1 177.2 118.4A24 24 0 0 0 157.7 144.5Z" fill="url(#logo)"/>
+  </g>
+  <g class="d" style="animation-delay:0.12s;transform-origin:985px 92px">
+    <circle cx="985.0" cy="92.0" r="49" fill="url(#glass)"/>
+    <circle cx="985.0" cy="92.0" r="48.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+    <path transform="translate(973.3 67.0) scale(1.3)" d="M4.5,4 H13.5 A2.5,2.5 0 0 1 16,6.5 V11.5 A2.5,2.5 0 0 1 13.5,14 H4.5 A2.5,2.5 0 0 1 2,11.5 V6.5 A2.5,2.5 0 0 1 4.5,4 Z M7.8,7.1 V10.9 L10.9,9 Z" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="985.0" y="110.0" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="16" font-weight="600" fill="#fff">MP4</text>
+  </g>
+  <g class="d" style="animation-delay:0.24s;transform-origin:1113px 166px">
+    <circle cx="1113.2" cy="166.0" r="49" fill="url(#glass)"/>
+    <circle cx="1113.2" cy="166.0" r="48.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+    <path transform="translate(1101.5 141.0) scale(1.3)" d="M4.5,3.5 H13.5 A2.5,2.5 0 0 1 16,6 V12 A2.5,2.5 0 0 1 13.5,14.5 H4.5 A2.5,2.5 0 0 1 2,12 V6 A2.5,2.5 0 0 1 4.5,3.5 Z M2.6,12.8 L6.5,9 L9.6,12 L11.6,10.2 L15.3,13.4 M11.6,6.9 A0.6,0.6 0 1 1 11.59,6.9 Z" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1113.2" y="184.0" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="16" font-weight="600" fill="#fff">WEBP</text>
+  </g>
+  <g class="d" style="animation-delay:0.36s;transform-origin:1113px 314px">
+    <circle cx="1113.2" cy="314.0" r="49" fill="url(#glass)"/>
+    <circle cx="1113.2" cy="314.0" r="48.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+    <path transform="translate(1101.5 289.0) scale(1.3)" d="M6,2.5 H10.5 L14,6 V14 A1.5,1.5 0 0 1 12.5,15.5 H6 A1.5,1.5 0 0 1 4.5,14 V4 A1.5,1.5 0 0 1 6,2.5 Z M10.5,2.5 V6 H14 M7.2,9.5 H11.3 M7.2,12.3 H11.3" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1113.2" y="332.0" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="16" font-weight="600" fill="#fff">PDF</text>
+  </g>
+  <g class="d" style="animation-delay:0.48s;transform-origin:985px 388px">
+    <circle cx="985.0" cy="388.0" r="49" fill="url(#glass)"/>
+    <circle cx="985.0" cy="388.0" r="48.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+    <path transform="translate(973.3 363.0) scale(1.3)" d="M6,2.5 H10.5 L14,6 V14 A1.5,1.5 0 0 1 12.5,15.5 H6 A1.5,1.5 0 0 1 4.5,14 V4 A1.5,1.5 0 0 1 6,2.5 Z M10.5,2.5 V6 H14 M7.2,9.5 H11.3 M7.2,12.3 H11.3" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="985.0" y="406.0" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="16" font-weight="600" fill="#fff">DOCX</text>
+  </g>
+  <g class="d" style="animation-delay:0.60s;transform-origin:857px 314px">
+    <circle cx="856.8" cy="314.0" r="49" fill="url(#glass)"/>
+    <circle cx="856.8" cy="314.0" r="48.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+    <path transform="translate(845.1 289.0) scale(1.3)" d="M3,8 V10 M6,5.5 V12.5 M9,3 V15 M12,6 V12 M15,8 V10" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="856.8" y="332.0" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="16" font-weight="600" fill="#fff">MP3</text>
+  </g>
+  <g class="d" style="animation-delay:0.72s;transform-origin:857px 166px">
+    <circle cx="856.8" cy="166.0" r="49" fill="url(#glass)"/>
+    <circle cx="856.8" cy="166.0" r="48.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+    <path transform="translate(845.1 141.0) scale(1.3)" d="M4.5,5.6 H10.4 A2.5,2.5 0 0 1 12.9,8.1 V12 A2.5,2.5 0 0 1 10.4,14.5 H4.5 A2.5,2.5 0 0 1 2,12 V8.1 A2.5,2.5 0 0 1 4.5,5.6 Z M6,2.9 H13 A2.8,2.8 0 0 1 15.8,5.7 V10.6" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="856.8" y="184.0" text-anchor="middle" font-family="'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,sans-serif" font-size="16" font-weight="600" fill="#fff">GIF</text>
+  </g>
+  </g>
+</svg>
